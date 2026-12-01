@@ -4,8 +4,11 @@ local floating_apps = {
     "org.gnome.Calculator",
     "org.gnome.eog",
     "org.gnome.Loupe",
+    "io.missioncenter.MissionCenter",
+    "com.github.tchx84.Flatseal",
     "imv",
-    "viewnior"
+    "viewnior",
+    "re.sonny.Eloquent"
 }
 
 -- 2. Loop through the array and apply the rules automatically
